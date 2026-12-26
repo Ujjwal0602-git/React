@@ -14,3 +14,22 @@ root.render(element) ;
 
 //In JSX
 //we can write code in HTML Format
+
+//problems for production ready code
+//Now I have to load the React file from the network on the website server  , that is the problem 
+//And if we write the code of React in our JS file then our file size becomes very large that is also the problem
+//To upload such a large file is also the problem
+//Now the whole code is also not of our use is also the problem
+//Now the whole code we have written is also not of our use
+
+//So optimize the code , remove comment and space  , 
+//The main goal is to decrease the size of the file :so that it can easily be loaded and run
+//So the bundler reads all our files , optimizes the code , remove spaces and comments , it takes the code of our use only from React and React DOM , and also use the useful part of the code written by us
+
+//npm init : TO install parcel
+//npm : Consider it the data base for all the JS related code , its an open source where anyone can contribute and anyone can use its content
+//use npm init to initialise npm to install any package of npm
+//use npm install parcel after npm init to install parcel in our system
+//I asked for parcel but it downloaded all the node modules , Why ?
+//Parcel uses all those other files to execute itself or parcel is dependent on all these files
+//so nodemodules ke andar all those codes are present that will run parcel

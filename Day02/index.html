@@ -9,8 +9,26 @@
 <body>
     <div id="root"></div>
 
-    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
-    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <!-- <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script> -->
+    <!-- Now no nedd to write thse above two  -->
+     <!-- Use npm install react and npm install react-dom to download the react and react-dom files -->
+    <!-- package.json contains all the information about on which my poject is dependent --> 
     <script src="./app.js"></script>
 </body>
 </html>
+<!-- For any update like version : 18.2.3 thse are :
+ Major.Minor.patch 
+ WE fix the bug inside patch update
+ In minor update we add new functionality in our code but we are using the same old functions also
+ In major update if we install the update in our system then we haave to do the changes in our code accordingly 
+ and if we dont do the changes then our code can crash
+
+ If we have ^18.2.3 then it says that it can take patch and minor changes only and not the major changes 
+ ~ it can take only patch changes-->
+ <!-- If we delete the node module and then also we write npm install on terminal then node module will be downloaded 
+  again this is due to package-lock.json contains the information of all the files of node modules so it can download by seeing the versions from there -->
+  <!-- So we are required to share or upload only HTML,CSS<JS,package.json,package-lock.json files and not the node modules because anyone can install the node modules
+   using package-lock.json file-->
+ <!-- Jab bhi ham npm se kuchh bhi install karte hain to vo nodemodules ke andar jaate hain or unse related saari information package.json ke andar jaati hain or unka exact version
+  package lock.json ke andar rahega , lock ke andar hamara currently logged version rahta h where as package.json sontains only the current major update and not the exact minor and patch updates-->

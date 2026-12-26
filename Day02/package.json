@@ -1,0 +1,25 @@
+{
+  "name": "reactbasic",
+  "version": "1.0.0",
+  "description": "\"Learning React\"",
+  "homepage": "https://github.com/Ujjwal0602-git/React#readme",
+  "bugs": {
+    "url": "https://github.com/Ujjwal0602-git/React/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ujjwal0602-git/React.git"
+  },
+  "license": "ISC",
+  "author": "Ujjwal Jain",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "parcel": "^2.16.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
