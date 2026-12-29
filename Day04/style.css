@@ -1,0 +1,56 @@
+body{
+    margin: 0px ;
+    padding: 0px ;
+    box-sizing: border-box;
+}
+
+.heading {
+    display: flex ;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.images {
+    position :relative ;
+    left: 40px;
+}
+
+.option{
+    padding-top: 10px;
+}
+
+.but , .pro {
+    margin-right: 10px;
+    height: 30px;
+    border: none;
+    background-color: white;
+    font-size: 15px;
+}
+
+.searchbar {
+    width: 400px ;
+    height: 30px ;
+    position : relative ;
+    top: 5px ;
+}
+
+.profile {
+    padding-top: 10px;
+    padding-right: 20px;
+
+
+}
+
+.middle{
+    background-color: rgb(250, 250, 247);
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 50px;
+    justify-content: center;
+}
+
+.card{
+    background-color: burlywood;
+    color: white;
+}
